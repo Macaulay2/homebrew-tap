@@ -1,8 +1,10 @@
 class Macaulay2Common < Formula
   desc "Software system for algebraic geometry research"
   homepage "http://macaulay2.com"
-  url "https://github.com/Macaulay2/M2-emacs.git", using: :git, revision: "ae882ab04da19f62c62462ef9604251a0b30a9f5"
-  version "1.26.06"
+  # nothing from the M2-emacs repository is actually used,
+  # but brew requires at least one url, so I gave it one.
+  url "https://github.com/Macaulay2/M2-emacs.git", using: :git, revision: "aeac7105993337648eae572d2f8fbec3d4aeeaca"
+  version "1.26.11"
   license any_of: ["GPL-2.0-only", "GPL-3.0-only"]
 
   bottle do
@@ -19,18 +21,16 @@ class Macaulay2Common < Formula
 
   keg_only "it only installs documentation for macaulay2/tap/M2"
 
-  resource "v1.26.06" do
-    url "https://ghcr.io/v2/macaulay2/tap/macaulay2/blobs/sha256:10c7e99660344f82945ad450bdef35b9665bffef15c986f24b805a7ea8d78dee",
+  resource "v1.26.11" do
+    url "https://ghcr.io/v2/macaulay2/tap/macaulay2/blobs/sha256:709535d7988a94d054aa92ca168509402461d596f177330e4b5a3aa3efc5e46e",
         header: "Authorization: Bearer QQ=="
-    sha256 "10c7e99660344f82945ad450bdef35b9665bffef15c986f24b805a7ea8d78dee"
+    sha256 "709535d7988a94d054aa92ca168509402461d596f177330e4b5a3aa3efc5e46e"
   end
 
   def install
-    resource("v1.26.06").stage buildpath
-    # nothing from the M2-emacs repository is actually used,
-    # but brew requires at least one url, so I gave it one.
-    mv buildpath/"1.26.06/share", prefix
-    mv buildpath/"1.26.06/lib",   prefix
+    resource("v1.26.11").stage buildpath
+    mv buildpath/"1.26.11/share", prefix
+    mv buildpath/"1.26.11/lib",   prefix
     rm_r share/"emacs"
   end
 
