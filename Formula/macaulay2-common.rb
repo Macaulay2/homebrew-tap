@@ -9,14 +9,12 @@ class Macaulay2Common < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/macaulay2/tap"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a2876c8c6c791db38b65b5c3d356662a8ec421dcbf71d508951ded34e2c921fc"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "7331e51cbac2923904e0b640c8a3fe075dff95c1756f8479d581b277f1254d23"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "79a1e15b26bc21d360e1f33e697d01e9ea38552659a044e10b93a89b4c1dc351"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "c5495ad7ea5d7daaaac17ba5dc94e037e187c563c11516b042bafffec27ac2de"
-    sha256 cellar: :any_skip_relocation, sequoia:           "17a2e82b6096cb7dc2b18d796f5a2d28d96b2cfdf8dae30965ef4c03a6cb1daf"
-    sha256 cellar: :any_skip_relocation, arm64_linux:       "8f15b56f30f22b447a5d5d6fded77970238d1541ff255b8e7cdd3fb2cfe33340"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "b08419987878c2d0aafa69d85620af0b1f76342d25c39d98f1a583a5d6deeba1"
+    manifest_sha256 "6a9e69a3a44863523ce4007dc8be6e12dc1e85fa32ea0e47fefcd7b40296ab16"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2626de770ff9253c9293474bda3dd65ef5bb28b8bff2ad0425f39c0d86c66a71"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6a8149a1c2891a451bbdd3eac50fb64a0cce0c1b7cb1d030a4d26696781bdfcd"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "9a1c6e349b1ef83436517a068a1b093bba1809635d737c0991a7bb097c5e5e12"
+    sha256 cellar: :any_skip_relocation, arm64_linux:       "1fde52006ad55e713e10d7517125e4b95550ca39f12df0dcc5576db3356f59e5"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "06228fa048799d31095d2de26ac0de29452a32147648ea0bf21cc91066037f9b"
   end
 
   keg_only "it only installs documentation for macaulay2/tap/M2"
