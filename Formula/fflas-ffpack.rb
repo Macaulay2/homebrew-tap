@@ -4,7 +4,7 @@ class FflasFfpack < Formula
   url "https://github.com/linbox-team/fflas-ffpack/releases/download/v2.5.0/fflas-ffpack-2.5.0.tar.gz"
   sha256 "dafb4c0835824d28e4f823748579be6e4c8889c9570c6ce9cce1e186c3ebbb23"
   license "LGPL-2.1-or-later"
-  revision 2
+  revision 3
 
   head "https://github.com/linbox-team/fflas-ffpack.git", using: :git, branch: "master"
 
@@ -43,6 +43,12 @@ class FflasFfpack < Formula
   patch do
     url "https://github.com/d-torrance/fflas-ffpack/commit/50d4dd82c6e16990acfaff97ed219bd47711138e.patch?full_index=1"
     sha256 "6731fe25e1f0cdbe554489c28170f442e8ddf9192822eb4d27fbe0bbb5449104"
+  end
+
+  # Fix build w/ C++20 and libc++ (https://github.com/linbox-team/fflas-ffpack/pull/425)
+  patch do
+    url "https://github.com/d-torrance/fflas-ffpack/commit/9cf3bd72486349ccfcc202dd42073b08b7133984.patch?full_index=1"
+    sha256 "12edf254dbda684a7aafabe1e4e88e05316c65054aaac3eccac2e86449bfb6c0"
   end
 
   patch :DATA
