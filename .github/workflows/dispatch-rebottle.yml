@@ -263,7 +263,7 @@ jobs:
             echo "was there before should still be there; this job only runs when every"
             echo "runner succeeded."
             echo
-            echo "Do **not** label it \`pr-pull\`: \`publish.yml\` runs \`brew pr-pull\` against"
+            echo "Do **not** run \`publish.yml\` on it: that runs \`brew pr-pull\` against"
             echo "this pull request's own workflow artifacts, which are not the bottles above."
           } >> "$GITHUB_STEP_SUMMARY"
 

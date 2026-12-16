@@ -51,7 +51,13 @@ brew audit Macaulay2/tap
 ```
 
 When a pull request becomes green (all checks passed), then you can publish the built bottles.
-To do so, label your PR as `pr-pull` and the workflow will be triggered. Do NOT merge the PR.
+To do so, run the [`brew pr-pull`](https://github.com/Macaulay2/homebrew-tap/actions/workflows/publish.yml)
+workflow with the PR number and, optionally, the PR's expected head commit SHA,
+either from the Actions tab or with:
+```
+gh workflow run publish.yml --repo Macaulay2/homebrew-tap -f pull_request=<number> [-f head_sha=<sha>]
+```
+Do NOT merge the PR.
 
 ## Bottling
 Pre-built Homebrew "bottles", which may be used instead of building from source,

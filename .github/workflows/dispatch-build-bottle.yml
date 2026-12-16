@@ -299,7 +299,7 @@ jobs:
             echo "- Review and merge: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/compare/main...${BOTTLE_BRANCH}?expand=1"
             echo
             echo "Expect exactly one added \`sha256\` line, with \`rebuild\` and the other"
-            echo "checksums untouched.  Do **not** label it \`pr-pull\`: \`publish.yml\` runs"
+            echo "checksums untouched.  Do **not** run \`publish.yml\` on it: that runs"
             echo "\`brew pr-pull\` without \`--keep-old\` and would regenerate the whole bottle block."
           } >> "$GITHUB_STEP_SUMMARY"
 
