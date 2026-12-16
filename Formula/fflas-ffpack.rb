@@ -10,13 +10,12 @@ class FflasFfpack < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/macaulay2/tap"
-    sha256 cellar: :any, arm64_golden_gate: "dd9f32e2a38a9b1d7876d96d8bbfc4962f8dd3ce6781e739172f744702c865dc"
-    sha256 cellar: :any, arm64_tahoe:       "d9248bab87ccccee65261cc70eedcf255d6a40ea68b7f377bfe9d96ed45898f0"
-    sha256 cellar: :any, arm64_sequoia:     "5ba7a7ba3623d5e061de9cde13552f1a8dc283f2418a109f497aac25a07818bc"
-    sha256 cellar: :any, arm64_sonoma:      "3116e012fa588db7b772337c3f02e211b0002525b1df8cad3973565d3fbb5a40"
-    sha256 cellar: :any, sequoia:           "f428820e0e08643286c223ec822723a51fba133c387cee3e1d2e6a16e7d69fbf"
-    sha256 cellar: :any, arm64_linux:       "184b79abb94005ad3a64977d1b310df05118c3106b496267985200c6cd5367e3"
-    sha256 cellar: :any, x86_64_linux:      "09fe48e5d48eae7ab5878797c4875c43ec0e6f357c9250471a7e35d5966ce017"
+    manifest_sha256 "f5c4488eabb75f0246d7d0905ad8b01d4a78b253da0fe10e35bed66a3555f270"
+    sha256 cellar: :any, arm64_golden_gate: "0039aae1b3024cacfd046169ef67fefa65ae9041d436907b32263b5c1b13a615"
+    sha256 cellar: :any, arm64_tahoe:       "462e807d2cc1d071d0cb39a46586b6391e776ed2e19fdb44a1811985e0859687"
+    sha256 cellar: :any, arm64_sequoia:     "d6fff8f4416b5cdd670a1ba64d58e560f0f8210f44716a26f90da958ae7d2c89"
+    sha256 cellar: :any, arm64_linux:       "1090afba44e9f863e983fbea35c87535c08775198b97b9a8b2a538ec54351bc0"
+    sha256 cellar: :any, x86_64_linux:      "6bdaf05ec862ed3f120185f2a5240f474adbeb5c3e427a475ea18f88bd29da1e"
   end
 
   depends_on "autoconf" => :build
