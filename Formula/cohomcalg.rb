@@ -7,14 +7,12 @@ class Cohomcalg < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/macaulay2/tap"
-    rebuild 2
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "10960a3c80de95abed91a41c7a06a34c44de93ddb74a6e6857a0d4b21d1c1a0d"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c436f6922dcd20a18a6ef10d38595b4266737725ddfe158eebe30f1d920871d1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "df917df886605342a3b62f831dc60c6ebb4257c478fcaa3dd3e327696d1ca694"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:      "ea1f8e946ab3f17dce6c77e56db8df744995e3f4c4ef229ef071c850430c17ff"
-    sha256 cellar: :any_skip_relocation, sequoia:           "0b07918965da5d1b67a92dde0fc60ae12cd80e2fbed144d384b18e008a143a09"
-    sha256 cellar: :any,                 arm64_linux:       "3cba01a4fce9e993ed9cbd4ed7fb93c19eecc1625ee096f5203acb45e4224d2e"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "a43ff2306819366ead3ca33d19271fe490acab04f4d72d20a85dc17b2d4a1bde"
+    manifest_sha256 "8cfd6292df0702f30487a524fb0b707e09b3d6771d44f7b23fdefac9f7bee087"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2af74a83c07e8e4c87c7b7e628b02622f6818dcb4b81b9d60fbb2bed1b6c7fe9"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f56c792ebd9ed9606f5d2cc97da8a6dab9bfbcfa4556ff3e749de05933e5d83e"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8ed0381354c279d22c02cdef55d6909012d43130da7781692d8130d66eadbbe8"
+    sha256 cellar: :any,                 arm64_linux:       "66da7b6b2f396def61b2e5f87722988c1a786924bc46054310d2433b0b0ff049"
+    sha256 cellar: :any,                 x86_64_linux:      "b892fe44d6437caa87ef6066d328ad83a72f2103bf7ab18ab7e3b30a955b6f7a"
   end
 
   def install
