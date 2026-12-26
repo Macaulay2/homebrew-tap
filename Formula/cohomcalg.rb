@@ -1,10 +1,9 @@
 class Cohomcalg < Formula
   desc "Computation of sheaf cohomologies for line bundles on toric varieties"
   homepage "https://github.com/BenjaminJurke/cohomCalg"
-  url "https://github.com/BenjaminJurke/cohomCalg/archive/refs/tags/v0.32.tar.gz"
-  sha256 "367c52b99c0b0a4794b215181439bf54abe4998872d3ef25d793bc13c4d40e42"
+  url "https://github.com/BenjaminJurke/cohomCalg/archive/refs/tags/v0.50.tar.gz"
+  sha256 "e59f4bf69b6d10cbc1349d0e2f41bc4bc455f6f39ae865ebbc65cf4206e97a85"
   license "GPL-3.0-only"
-  revision 1
 
   bottle do
     root_url "https://ghcr.io/v2/macaulay2/tap"
