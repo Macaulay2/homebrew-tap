@@ -16,10 +16,7 @@ class Cohomcalg < Formula
   end
 
   def install
-    ENV.cxx11
-    system "make", "prefix=#{prefix}",
-           "CXXFLAGS=-std=gnu++11",
-           "CC=#{ENV.cc}", "LD=#{ENV.cxx}"
+    system "make"
     bin.install "bin/cohomcalg"
   end
 
