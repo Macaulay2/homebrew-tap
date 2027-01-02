@@ -1,8 +1,8 @@
 class Cohomcalg < Formula
   desc "Computation of sheaf cohomologies for line bundles on toric varieties"
   homepage "https://github.com/BenjaminJurke/cohomCalg"
-  url "https://github.com/BenjaminJurke/cohomCalg/archive/refs/tags/v0.50.tar.gz"
-  sha256 "e59f4bf69b6d10cbc1349d0e2f41bc4bc455f6f39ae865ebbc65cf4206e97a85"
+  url "https://github.com/BenjaminJurke/cohomCalg/archive/refs/tags/v0.60.tar.gz"
+  sha256 "9a43acfd75595eaa01e3b33215776df88704339d46a11d2491f89d441ff1635a"
   license "GPL-3.0-only"
 
   bottle do
