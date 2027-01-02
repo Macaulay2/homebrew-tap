@@ -21,6 +21,13 @@ class Cohomcalg < Formula
   end
 
   test do
-    system "true"
+    (testpath/"P2.in").write <<~EOS
+      vertex x0 | GLSM: (1);
+      vertex x1 | GLSM: (1);
+      vertex x2 | GLSM: (1);
+      srideal [x0*x1*x2];
+      ambientcohom O(-3);
+    EOS
+    assert_match "{{0,0,1}", shell_output("#{bin}/cohomcalg --integrated --nomonomfile P2.in")
   end
 end
