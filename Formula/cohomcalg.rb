@@ -7,12 +7,12 @@ class Cohomcalg < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/macaulay2/tap"
-    manifest_sha256 "8cfd6292df0702f30487a524fb0b707e09b3d6771d44f7b23fdefac9f7bee087"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "2af74a83c07e8e4c87c7b7e628b02622f6818dcb4b81b9d60fbb2bed1b6c7fe9"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "f56c792ebd9ed9606f5d2cc97da8a6dab9bfbcfa4556ff3e749de05933e5d83e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "8ed0381354c279d22c02cdef55d6909012d43130da7781692d8130d66eadbbe8"
-    sha256 cellar: :any,                 arm64_linux:       "66da7b6b2f396def61b2e5f87722988c1a786924bc46054310d2433b0b0ff049"
-    sha256 cellar: :any,                 x86_64_linux:      "b892fe44d6437caa87ef6066d328ad83a72f2103bf7ab18ab7e3b30a955b6f7a"
+    manifest_sha256 "7553b9805cb6987ffb44a8d02871e42100c18d2f29bd671df39aa3ae9bef50a3"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "4654eb2508beb0cd728a720d9531868dbafbb4b0b4c40932a3d04f25836da46e"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "87323d875803976d563a5b078e0ed457926733d50b037e2e1495fcdf7dec8166"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "1737940d994698a711d85f5efd642ab9997d4ef161ed9d064328bdab666322a0"
+    sha256 cellar: :any,                 arm64_linux:       "802495b456cd4c745c0d8d3c91ca2d997e26e18cadf8b3ea4bfa97c1e2e8db2d"
+    sha256 cellar: :any,                 x86_64_linux:      "c40dd54303d48f8d9db31034bfff349cd0d91ad243b5911afebc4749a949d320"
   end
 
   def install
